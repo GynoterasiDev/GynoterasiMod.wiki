@@ -1,0 +1,1 @@
+Welcome to the GynoterasiMod wiki. This serves as a both a source of information, a design doc, and and casual roadmap for what I want this mod to be. Anything in _italics_ is not yet implemented, so keep that in mind as you browse.
