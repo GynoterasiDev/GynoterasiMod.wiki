@@ -1,0 +1,17 @@
+The genes are the second most important feature of the mod, being that they are the building blocks that make up the Gynoterasi Genotypes.
+- [[Fire Breath]]
+- [[Dyadic Hormonal Regulation]]
+- [[Possessive Androphilia]]
+- [[Possessive Gynophilia]]
+- [[Dominant Ovum]]
+- [[Dominant Sperm]]
+- [[Larger Body]]
+- [[Smaller Body]]
+- [[Small Claws]]
+- [[Talons]]
+- [[Vicious Bite]]
+- [[Wing Arms]]
+- [[Forced Female]]
+- [[Forced Male]]
+- [[Ninetails]]
+
